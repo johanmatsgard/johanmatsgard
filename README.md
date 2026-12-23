@@ -1,12 +1,12 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img src="assets/banner-light.png" alt="Johan Matsgård. Brand, growth and the AI behind them. Head of Marketing at Elvy, 20 years in growth and brand, 12 as agency co-founder and CEO." width="100%"></picture>
 
-<p align="center"><a href="https://www.linkedin.com/in/johanmatsgard/">LinkedIn</a> · <a href="https://github.com/johanmatsgard/vaken">vaken</a> · <a href="https://www.elvyenergy.com/design-system">Elvy design system</a></p>
+<p align="center"><a href="https://johanmatsgard.com">johanmatsgard.com</a> · <a href="https://www.linkedin.com/in/johanmatsgard/">LinkedIn</a> · <a href="https://github.com/johanmatsgard/vaken">vaken</a></p>
 
-**I lead growth and brand, and I build the AI that scales it.** Today I am Head of Marketing at Elvy in Stockholm, part of its leadership team, where I lead a small team. Since I joined in March, our website conversion rate grew 4.5× and leads from our own channels per day grew 9×. Before that, I co-founded Digital Fans and led it as Nordic CEO for twelve years. We combined with NORD DDB to become a group of 300+ people across the four Nordic countries, where I also led growth strategy and digital transformation. Along the way my teams and I have worked with McDonald's, Vattenfall, Klarna, Nordea, SKF, Volkswagen Group, Telenor, Verifone, MTG, ABBA The Museum and many more exciting brands, among them some of the region's award-winning campaigns.
+**I lead growth and brand, and I build the AI that scales it.** Today I am Head of Marketing at Elvy in Stockholm, part of its leadership team, where I lead a small team. Since I joined in March, our website conversion rate grew 4.5× (we can't pin that on any single change) and leads from our own channels per day grew 9×. Before that, I co-founded Digital Fans and led it as Nordic CEO for twelve years. We combined with NORD DDB to become a group of 300+ people across the four Nordic countries, where I also led growth strategy and digital transformation. Along the way my teams and I have worked with McDonald's, Vattenfall, Klarna, Nordea, SKF, Volkswagen Group, Telenor, Verifone, MTG, ABBA The Museum and many more exciting brands, among them some of the region's award-winning campaigns.
 
 **What I lead.** Brand, growth and demand generation at Elvy: positioning, every acquisition channel, partnerships, and the customer journey from first visit to signed contract. I own the growth numbers on the leadership team.
 
-I direct the AI agents that write the code, and I own the result. Since joining I have shipped three systems: elvyenergy.com, which converts 4.5× better than the old site; Apollo, the AI marketing crew I build for our team; and vaken, open-source mission control for Claude Code. I set the plan, agents build, a gate checks every change, and nothing ships without my sign-off.
+I direct the AI agents that write the code, and I own the result. Since joining I have shipped three systems: elvyenergy.com, which converts 4.5× better than the old site; Apollo, the AI marketing crew I build for our team; and, on my own time, vaken, a small open-source side pane for Claude Code. I set the plan, agents build, a gate checks every change, and nothing ships without my sign-off.
 
 ### Featured
 
@@ -14,7 +14,7 @@ I direct the AI agents that write the code, and I own the result. Since joining 
 <tr>
 <td width="33%"><a href="#elvyenergycom-a-website-marketing-runs-without-a-developer-queue"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/featured-elvy.webp"><img src="assets/featured-elvy-light.webp" alt="elvyenergy.com: 4.5× the conversion"></picture></a></td>
 <td width="33%"><a href="#apollo-a-small-team-with-the-reach-of-a-big-one"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/featured-apollo.webp"><img src="assets/featured-apollo-light.webp" alt="Apollo: a small team with the reach of a big one"></picture></a></td>
-<td width="33%"><a href="#vaken-mission-control-for-claude-code"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/featured-vaken.webp"><img src="assets/featured-vaken-light.webp" alt="vaken: mission control for Claude Code"></picture></a></td>
+<td width="33%"><a href="#vaken-a-small-side-pane-for-claude-code"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/johanmatsgard/vaken/main/docs/pictures/banner-dark.webp"><img src="https://raw.githubusercontent.com/johanmatsgard/vaken/main/docs/pictures/banner-light.webp" alt="vaken: a small side pane for Claude Code"></picture></a></td>
 </tr>
 </table>
 
@@ -36,13 +36,9 @@ Every change ships the same way: an agent edits the code, opens a pull request w
 <table>
 <tr>
 <td width="50%"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/elvy-site.webp"><img src="assets/elvy-site-light.webp" alt="Scrolling through elvyenergy.com"></picture><br><b>The site.</b> Swedish and English, with an onboarding flow that looks up your house from your address. <a href="https://www.elvyenergy.com/">Visit it</a></td>
-<td width="50%"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/elvy-ds.webp"><img src="assets/elvy-ds-light.webp" alt="The public Elvy design system: tokens and components"></picture><br><b>The design system.</b> Public, and it renders the real components. <a href="https://www.elvyenergy.com/design-system">Open it</a></td>
+<td width="50%"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/elvy-ds.webp"><img src="assets/elvy-ds-light.webp" alt="The Elvy design system: tokens and components"></picture><br><b>The design system.</b> The tokens and components the whole site is built from.</td>
 </tr>
 </table>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/elvy-offer.webp"><img src="assets/elvy-offer-light.webp" alt="Coming soon: your price, in minutes. Answer a few questions and an indicative offer for the full package appears." width="100%"></picture>
-
-**Coming soon: your price, in minutes.** An auto-offer flow in the onboarding. After that, the whole way to a signed contract, online.
 
 <details>
 <summary><b>How the site is built and run</b></summary>
@@ -65,7 +61,7 @@ Stack: Next.js (App Router), React 19, TypeScript, Tailwind v4, next-intl, React
 
 **Apollo takes the routine, so a small team can do the work of a big one.**
 
-I build the tools our team needs, and Apollo is the biggest. It spots the angle before anyone asks, makes sure no customer question waits, and reacts while a moment still matters. Every ad channel sits next to signed customers, so each call rests on real numbers, and every recommendation gets a verdict. As Elvy grows, the same team covers more ground, so we hire for ideas, not for routine. People keep the ideas, the bold tests and the customers.
+I build the tools our team needs, and Apollo is the biggest. It spots an angle early and helps us react while a moment still matters. Every ad channel sits next to signed customers, so each call rests on real numbers, and every recommendation gets a verdict. As Elvy grows, the same team covers more ground, so we hire for ideas, not for routine. People keep the ideas, the bold tests and the customers.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/apollo-climb.webp"><img src="assets/apollo-climb-light.webp" alt="Every week, more of marketing flies itself. Areas move from Apollo watches, to Apollo drafts, to Apollo runs it." width="100%"></picture>
 
@@ -100,41 +96,27 @@ Marketing is the first part of Elvy where we let AI take us this far. We approac
 Stack: Next.js 16, Supabase (EU), Firestore (company data), Inngest, Anthropic SDK, Vercel. [Full write-up](https://github.com/johanmatsgard/apollo-case-study)
 </details>
 
-## vaken: mission control for Claude Code
+## vaken: a small side pane for Claude Code
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/vaken-hero.webp"><img src="assets/vaken-hero-light.webp" alt="vaken: stays awake, so you don't have to. It stops git reset --hard and waits for your OK." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/johanmatsgard/vaken/main/docs/pictures/film-dark.webp"><img src="https://raw.githubusercontent.com/johanmatsgard/vaken/main/docs/pictures/film-light.webp" alt="An afternoon in fast motion: the pane is folded while four chats work, and opens when one of them needs you" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/vaken-proof.webp"><img src="assets/vaken-proof-light.webp" alt="About 70% smaller context on long sessions, a safety stop, done-checks, and private by design." width="100%"></picture>
+**Which chat needs you, how full this one is, and how much of your plan is left.** Run many Claude Code sessions and see it at a glance, beside the chat.
 
-<sub>How we measured "about 70% lighter": the median of 361 compactions of sessions larger than 150,000 tokens in my own Claude Code use, October 2026. Context before the compaction against the first request after it.</sub>
+- **It only reads and shows.** It never sends a message, never stops a step and never changes a setting.
+- **Private by design.** No server, no telemetry and no network requests. It never reads the messages of your chats.
+- **Free and open source** (MIT), for macOS and Windows 11.
+- **Built by one person**, on my own time, with Claude Code agents that I plan, run and review.
 
-Run ten Claude Code sessions and still know exactly where each one stands. vaken stops risky commands like `git reset --hard` and waits for your OK when Claude Code would not ask first, with undo. It compacts long sessions at a calm moment, so the context ends up about 70% smaller. I designed and built it alone with agents I plan and review and released it as open source, with tests on Mac and Windows on every change. No server, no telemetry.
-
-<table>
-<tr><td width="50%"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/vaken-needs.webp"><img src="assets/vaken-needs-light.webp" alt="Know what needs you, at a glance"></picture></td><td width="50%"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/vaken-limits.webp"><img src="assets/vaken-limits-light.webp" alt="Never hit your limit by surprise"></picture></td></tr>
-<tr><td width="50%"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/vaken-context.webp"><img src="assets/vaken-context-light.webp" alt="Long sessions, about 70% lighter"></picture></td><td width="50%"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/vaken-safety.webp"><img src="assets/vaken-safety-light.webp" alt="A stop before a risky step"></picture></td></tr>
-<tr><td width="50%"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/vaken-agents.webp"><img src="assets/vaken-agents-light.webp" alt="Every helper, in one list"></picture></td><td width="50%"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/vaken-trust.webp"><img src="assets/vaken-trust-light.webp" alt="Done means done: proof checks and away mode"></picture></td></tr>
-</table>
-
-<details>
-<summary><b>How it's built</b></summary>
-<br>
-
-- **Native first.** Every size and colour is measured from Claude Code Desktop in points and kept in one tokens file. A check fails the build on any raw number.
-- **Safety guards.** It reads each tool call before it runs. Deletes, force-pushes and wipes stop and wait for your OK when Claude Code would not ask first.
-- **Private by design.** No account, no server. Everything stays in a local file on your computer.
-- **Tested in CI.** Every pull request runs the checks on Mac and Windows before it can merge.
-- **Built by one person**, with Claude Code agents that I plan, run and review.
-</details>
-
-Install it in ten seconds:
+The first vaken did much more: it stopped risky commands and kept copies to undo from. It did too much on its own, so I started again with less.
 
 ```
 claude plugin marketplace add johanmatsgard/vaken
 claude plugin install vaken@vaken
 ```
 
-[See vaken on GitHub](https://github.com/johanmatsgard/vaken) · [Guide](https://github.com/johanmatsgard/vaken/blob/main/docs/guide.md)
+[See vaken on GitHub](https://github.com/johanmatsgard/vaken) · [What it reads and stores](https://github.com/johanmatsgard/vaken/blob/main/PRIVACY.md)
+
+vaken is an independent project and isn't affiliated with Anthropic.
 
 ## How I work
 
@@ -161,6 +143,6 @@ A design system gives you the parts. The loop decides what a page should do with
 - Judged on a phone first. Mock data only.
 </details>
 
-**Now:** reading every recorded sales call to learn what makes people sign, and [testing an AI moderator on 100 Swedish social media comments](https://github.com/johanmatsgard/jev-svenska-triage).
+**Now testing:** [an AI moderator on 100 Swedish social media comments](https://github.com/johanmatsgard/jev-svenska-triage). The comments are made up, and there is no result yet.
 
 Happy to compare notes on AI in marketing teams. [LinkedIn](https://www.linkedin.com/in/johanmatsgard/)
