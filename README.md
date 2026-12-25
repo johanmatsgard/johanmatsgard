@@ -12,7 +12,7 @@ I direct the AI agents that write the code, and I own the result. Since joining 
 
 <table>
 <tr>
-<td width="33%"><a href="#elvyenergycom-a-website-marketing-runs-without-a-developer-queue"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/featured-elvy.webp"><img src="assets/featured-elvy-light.webp" alt="elvyenergy.com: 4.5× the conversion"></picture></a></td>
+<td width="33%"><a href="#elvyenergycom-a-website-marketing-runs-without-a-developer-queue"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/featured-elvy.webp"><img src="assets/featured-elvy-light.webp" alt="elvyenergy.com: 4.8× the conversion"></picture></a></td>
 <td width="33%"><a href="#apollo-a-small-team-with-the-reach-of-a-big-one"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/featured-apollo.webp"><img src="assets/featured-apollo-light.webp" alt="Apollo: a small team with the reach of a big one"></picture></a></td>
 <td width="33%"><a href="#vaken-a-small-side-pane-for-claude-code"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/johanmatsgard/vaken/main/docs/pictures/banner-dark.webp"><img src="https://raw.githubusercontent.com/johanmatsgard/vaken/main/docs/pictures/banner-light.webp" alt="vaken: a small side pane for Claude Code"></picture></a></td>
 </tr>
@@ -31,7 +31,7 @@ Every change ships the same way: an agent edits the code, opens a pull request w
 - **One gate.** No change merges without lint, types, tests, contrast and a token check. Off-brand styling cannot slip in.
 - **Built for campaigns.** Wired to Apollo: a new campaign gets its own landing page fast, tracked from day one.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/uplift-dark.webp"><img src="assets/uplift-light.webp" alt="Conversion rate: 4.5× the old site." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/uplift-dark.webp"><img src="assets/uplift-light.webp" alt="Conversion rate: 4.8× the old site." width="100%"></picture>
 
 <table>
 <tr>
@@ -80,6 +80,8 @@ I build the tools our team needs, and Apollo is the biggest. It spots an angle e
 ### 4. The team goes further
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/apollo-act4.webp"><img src="assets/apollo-act4-light.webp" alt="The team goes further. Hours back for the work that matters: Apollo takes the routine; people take the bets. Keeps every week pointed at the goal. Tells leadership the story, every Thursday." width="100%"></picture>
+
+**What comes next: Orbit Workspace.** Apollo began as a way to scale myself, while I was alone in marketing. In September I got colleagues, and I adapted it for the team. To future-proof it, I am now building the next version from the ground up: Orbit Workspace, in parts that can be improved one at a time. [More about it](https://johanmatsgard.com/work/orbit/)
 
 Marketing is the first part of Elvy where we let AI take us this far. We approach every other part of Elvy the same way.
 
